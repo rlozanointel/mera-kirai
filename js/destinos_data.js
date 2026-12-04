@@ -377,7 +377,7 @@ const DESTINOS_DB = [
         estado: "Guerrero",
         precio: 0,
         precio_texto: "Fin de Año • Cotizar Transporte o Paquete",
-        anticipo_apartado: "Apartado por confirmar según unidad/hotel",
+        anticipo_apartado: "Apartado $500 MXN (tarifa cerrada según hotel o casa y transporte)",
         tipo_transporte: "Autobús Turístico (40–45 pax) o Camioneta 12–15 pax",
         duracion: "Fin de Año (31 de Diciembre — 2 a 3 noches)",
         distancia: "390 km desde Puebla",

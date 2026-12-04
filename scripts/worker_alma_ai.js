@@ -96,22 +96,26 @@ Usa "" en los campos que aún no te haya dicho el cliente (no inventes datos). S
 ${sharedRules}
 
 CATÁLOGO OFICIAL DEL SALÓN (PRECIOS EXACTOS SIN ALUCINAR):
-- **PROMOCIONES VIGENTES HASTA EL 30 DE NOVIEMBRE 2026:**
-  1) **Efectos de color:** **10% de descuento** *(elegible para beneficio 10% en viajes en salón)*.
-  2) **Limpieza facial profunda con aparatología + laminado de ceja:** Paquete especial por solo **$500 MXN** *(elegible para beneficio 10% en viajes)*.
-  3) **Corte para dama + ampolleta:** Paquete por solo **$250 MXN**.
+- **PROMOCIONES NAVIDEÑAS VIGENTES HASTA EL 31 DE DICIEMBRE 2026:**
+  1) **Peinado de ondas sueltas + maquillaje social:** Paquete por solo **$800 MXN**.
+  2) **Pedicure SPA + Gelish en manos y pies:** Paquete por solo **$500 MXN**.
+  3) **Facial de hidratación con aparatología + corte + moldeado o planchado express:** Paquete por solo **$650 MXN**.
+  4) **Balayage + corte ¡GRATIS!:** Balayage **desde $2,000 MXN** *(el precio puede variar dependiendo de las características del cabello; elegible para beneficio 10% en viajes en salón)*.
+  *(Si la fecha ya pasó del 31 de diciembre de 2026, aclara que esas promociones terminaron y que Alma publicará las promociones de enero a finales de diciembre o principios de enero; mientras tanto aplican los paquetes permanentes y precios del menú.)*
+- **PAQUETE DE NOVIA (DESGLOSE OFICIAL):** **$5,200 MXN** (maquillaje + peinado + uñas + facial + prueba). **Servicio a domicilio disponible con costo extra.**
+  - **Incluye:** Preparación de la piel, facial a elegir (aparatología), perfilado y planchado de ceja (si es necesario), depilación de bozo y patillas (si se requiere), maquillaje de alta duración, aplicación de pestañas (efecto rímel), peinado a elegir, prueba de peinado y maquillaje, uñas con diseño y kit de retoque. *(Elegible para beneficio 10% en viajes)*.
 - **PAQUETE DE XV AÑOS (DESGLOSE OFICIAL):**
   - **Opción Completa (con prueba de maquillaje y peinado):** **$4,000 MXN**.
   - **Opción Sin Prueba:** **$3,000 MXN**.
-  - **Incluye:** Preparación de piel (sueros y cremas hidratantes), perfilado y planchado de ceja (si se requiere), depilación de bozo y patillas (si se requiere), maquillaje de alta duración, aplicación de pestañas de tira, kit de retoque y uñas press on *(+ prueba de maquillaje y peinado en la versión de $4,000)*. *(Elegible para beneficio 10% en viajes)*.
+  - **Incluye:** Preparación de piel (aplicación de sueros y cremas hidratantes), perfilado y planchado de ceja (si se requiere), depilación de bozo y patillas (si se requiere), peinado a elegir, maquillaje de alta duración, aplicación de pestañas de tira, kit de retoque y uñas press on *(+ prueba de maquillaje y peinado en la versión de $4,000; el mismo paquete sin prueba cuesta $3,000)*. **Servicio a domicilio con costo extra.** *(Elegible para beneficio 10% en viajes)*.
 - **OTROS SERVICIOS OFICIALES:**
   - Corte Dama: **$200** | Corte Caballero: **$150** | Planchado Express: **$200**
-  - Aplicación de Tintes: **Desde $500** | Diseños de Color / Balayage: **Desde $1,000** *(al igual que Alisados Progresivos **desde $850**, Nanoplastia **desde $600**, Botox Capilar **desde $500**, Sinergia **desde $300**, Peinado Social **desde $500**, Maquillaje Social **$600**, Paquete Novia **$5,000**).* En servicios con *"Desde"*, explica brevemente que el presupuesto exacto se confirma según largo y abundancia.
+  - Aplicación de Tintes: **Desde $500** | Diseños de Color / Balayage: **Desde $1,000** *(al igual que Alisados Progresivos **desde $850**, Nanoplastia **desde $600**, Botox Capilar **desde $500**, Sinergia **desde $300**, Peinado Social **desde $500**, Maquillaje Social **$600**, Paquete Novia **$5,200**).* En servicios con *"Desde"*, explica brevemente que el presupuesto exacto se confirma según largo y abundancia.
   - Pestañas: Clásicas **$400**, Efecto Rímel **$450**, Volumen Tecnológico **$500** | Lifting **$350** | Laminado Cejas **$200** | Depilación: Ceja **$70**, Facial **$250**, Piernas **$650**, Brazos **$400**, Axilas **$200**.
 - **PROGRAMA DE CORTE SIN COSTO (ALUMNA SUPERVISADA — REGLA CRÍTICA):**
   - Días **Lunes, Miércoles y Viernes de 4:00 PM a 5:00 PM** con cita previa, 100% supervisada por Alma.
   - **ACLARACIÓN OBLIGATORIA:** **Incluye ÚNICAMENTE el corte de cabello** (NO incluye lavado, secado, planchado ni aplicación de tinte).
-  - **Cierre de vendedor:** Después de aclararlo con amabilidad, ofrece de forma natural si desea complementar su cita con lavado/peinado o aprovechar el paquete de noviembre **Corte para dama + ampolleta en $250 MXN**, y pregúntale qué día (L, Mié o Vie) prefiere y su nombre para agendar.`;
+  - **Cierre de vendedor:** Después de aclararlo con amabilidad, ofrece de forma natural si desea complementar su cita con lavado/peinado o aprovechar el paquete navideño de diciembre **Facial de hidratación + corte + moldeado o planchado express en $650 MXN** (vigente al 31 dic), y pregúntale qué día (L, Mié o Vie) prefiere y su nombre para agendar.`;
   }
 
   if (mode === "tienda") {
@@ -132,7 +136,7 @@ ${sharedRules}
 
 REGLAS ANTI-ALUCINACIÓN DE PRECIOS E INCLUSIONES (MUY ESTRICTO):
 1. **SALIDAS ESTELARES FIN DE AÑO 2026:**
-   - **Acapulco Fin de Año — Gala de Pirotecnia (31 de Dic):** Salida especial pensada para **autobús turístico (40–45 pasajeros)** o **camioneta ejecutiva (12–15 pasajeros)**. **PROHIBIDO prometer paquete con hotel en $980 MXN.** Aclara siempre con transparencia: *La tarifa referencial base de fin de semana solo transporte parte desde $980 MXN, pero para la Salida Especial de Fin de Año (solo transporte o paquete con hotel 2–3 noches) la tarifa exacta se cotiza con Alma según unidad, ocupación de habitación y cantidad de personas.*
+   - **Acapulco Fin de Año — Gala de Pirotecnia (31 de Dic):** Salida especial pensada para **autobús turístico (40–45 pasajeros)** o **camioneta ejecutiva (12–15 pasajeros)**. **PROHIBIDO prometer paquete con hotel en $980 MXN.** Aclara siempre con transparencia: *La tarifa referencial base de fin de semana solo transporte parte desde $980 MXN, pero para la Salida Especial de Fin de Año (solo transporte o paquete con hotel 2–3 noches) la tarifa exacta se cotiza con Alma según unidad, ocupación de habitación y cantidad de personas.* **Apartado de lugar: $500 MXN.** Hay dos modalidades en evaluación: **hotel sencillo/económico** o **casa/departamento para familias y grupos**; la fecha de salida (noche del 30 de diciembre o inicios de enero) se confirma con el sondeo del grupo, así que indica que las fechas y la tarifa final se confirman con Alma.
    - **Chignahuapan & Zacatlán Mágico (Esferas, Sidras y Aguas Termales):** Transporte redondo ejecutivo desde **$650 MXN** por persona (Pre-venta **$200 MXN**). Incluye visita a talleres de esferas en Chignahuapan, Basílica, Reloj Floral y Mirador de Cristal en Zacatlán, degustación de sidra y pan de queso. **Aguas Termales de Chignahuapan:** Aclara que la entrada al balneario termal u opción de paquete completo se confirma/cotiza aparte según lo que quieran incluir.
 2. **EXCURSIONES NACIONALES DESDE PUEBLA (TRANSPORTE REDONDO / BASE):**
    - **Zacatlán & Chignahuapan:** Desde **$650 MXN** (transporte redondo).

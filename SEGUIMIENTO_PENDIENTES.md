@@ -196,3 +196,32 @@ Recordatorios integrados en el panel de control (`#view-gestor`) y programados p
 - **Pendiente a Futuro #2 — Psicología de Experiencias en Copy Web:**
   - Refinar encabezados de tarjetas y confirmaciones en `index.html` y `estetica.html` para vender recuerdo, anticipación y experiencia (no solo "transporte redondo").
 
+---
+
+### 31. Acuerdos Reunión Presencial 25/Nov/2026 (`20261125_124737.m4a`) + Audio WhatsApp 29/Nov/2026 — Saldo Pendiente (`$700`), Iguala `$1,500/mes` y Meta Muse "Nina"
+- **Saldo Web Pendiente (`$700.00 MXN` tras abono de `$300.00 MXN`):**
+  - El `26/Nov/2026` (`10:44 AM`) Rogerman solicitó un adelanto urgente por WhatsApp; Hermana Alma envió transferencia (*"Aunque sea esto, la próxima semana ya me emparejó por fa"*) y Rogerman confirmó haber recibido **`$300.00 MXN`** (ya ejercidos), quedando **`$700.00 MXN`** pendientes sobre el proyecto web de `$6,000.00 MXN`.
+  - En su nota de voz del domingo **`29/Nov/2026` (`23:07 hrs`)**, Alma explicó que atraviesa apuro económico (*"estoy pasando un poquito economía difícil... ¿por qué crees que me he atrasado un poquito en darte abonos también a ti? ... en la semana este también te voy a transferir otro poquito, dame chance"*).
+- **Acuerdo de Iguala Mensual (`$1,500.00 MXN/mes`) y Cláusula de Cobro (Día 5 vs. Fecha de Inicio):**
+  - Alma propuso y Rogerman aceptó el Plan Base de **`$1,500.00 MXN/mes`** (mantenimiento 3 portales, Alma IA, actualizaciones y SEO/GEO; sin pauta ni video pagado).
+  - Según [Cotizacion_MeraKirai_HnaAlma_v3.html](file:///home/rogerman/Downloads/Cotizacion_MeraKirai_HnaAlma_v3.html#L490-L491), la mensualidad se paga por adelantado **a más tardar el día 5**, pero **la primera mensualidad inicia únicamente cuando el cliente confirme, tras concluir los ajustes iniciales de la plataforma y quedar lista la etapa de promoción** (aún pendientes: Paquete de Novia, promos de diciembre, Facebook comercial en "Nina" y definición de Acapulco/Chignahuapan). No exige cobro automático el `5/Dic` mientras no acuerden fecha formal de arranque.
+- **Tienda e Insumos (`tienda.html`):** Alma confirmó que **NO deben mostrarse precios públicos** en las líneas de productos (Lendan, Avyna, Veruska, etc.) y enviará material publicitario adicional.
+- **Diseño de Flyers y Red de Referidos:** Alma conservará a **Giovanni** para el diseño mensual de promociones (solicitándole incluir URL/QR pequeño del sitio) y lo presentará como posible intermediario/comisionista para referir sitios web de Rogerman.
+- **Asistente IA de Escritorio ("Nina" / Meta Muse):** Instalada en Windows bajo Gmail **`almaluis.sur`** + **Google Calendar** (avisos urgentes únicamente en la mañana). *Pendiente:* Vincular la página de **Facebook del salón** cuando Alma recupere sus credenciales.
+- **Salidas de Diciembre 2026 en Definición:**
+  - **Chignahuapan + Aguas Termales:** Tentativo 2ª semana de diciembre (miércoles o jueves; consultar tarifa de grupo en termales).
+  - **Acapulco Fin de Año:** Salida miércoles `30/Dic` por la noche $\to$ `31/Dic`, `1/Ene` y `2/Ene` (`3` noches, apartado fijado en **`$500.00 MXN`**; buscar alternativa de casa disponible y sondear viabilidad de Navidad `24–26/Dic`).
+- **Pendiente de Estética:** Alma enviará la hoja de desglose de **Paquete de Novia** (formato similar a XV Años).
+
+---
+
+### 32. Ajustes Aplicados 04/Dic/2026 — Promos Diciembre, Novia `$5,200`, Revistas Dic/Ene y Acapulco `$500`
+- **Estética (`estetica.html`):** Promos de noviembre sustituidas por las 4 promos navideñas (vigencia 31/Dic/2026): Ondas + Maquillaje `$800`, Pedicure SPA + Gelish `$500`, Facial + Corte + Moldeado/Planchado `$650`, Balayage desde `$2,000` + corte gratis. Imágenes en `img/salon/promos_dic_2026/`.
+- **Carrusel:** retirados 3 flyers vencidos (`promo_servicios_alma.jpg` "JULIO", `promo_ysidi_color.jpg`, `thumb_paquetes_alma.jpg`); se agregaron 3 flyers de diciembre.
+- **Paquete de Novia:** `$5,000` → `$5,200` con 10 conceptos y "servicio a domicilio (costo extra)" (HTML, JSON-LD, FAQ y prompt de Alma IA). **XV Años:** se agregó peinado a elegir y domicilio costo extra.
+- **No se subió** el flyer de la Hermana Lulú (decisión de Rogerman).
+- **Acapulco y Chignahuapan:** siguen activos. Acapulco: apartado `$500 MXN`, hotel sencillo o casa/departamento, fecha por confirmar tras sondeo del domingo (posible inicio de enero).
+- **Revistas:** `Catalogo_Editorial_La_Ruta_Del_Aguila_2026.pdf` (Diciembre, actualizada) y nueva `Catalogo_Editorial_Enero_2027.pdf` (incluye Estética con paquetes permanentes Novia/XV, corte gratis y bono 10%).
+- **4 Hojas Manuscritas Verificadas al 100%:** `IMG-20261024-WA0000.jpg` y `IMG-20261024-WA0001.jpg` (menú completo de 19 servicios), `IMG-20261125-WA0005.jpg` (XV Años `$4,000 / $3,000` + domicilio extra) y `IMG-20261125-WA0008.jpg` (Novia `$5,200` + domicilio extra). Todo cuadrado contra `estetica.html`, JSON-LD y `worker_alma_ai.js`.
+- **⚠️ Pendiente:** desplegar `scripts/worker_alma_ai.js` en Cloudflare (no hay credenciales de `wrangler` en esta máquina; el chat IA en vivo sigue con el prompt anterior hasta desplegarlo).
+- **Pendiente:** promos de enero de Alma (finales de dic / inicios de ene) → actualizar `estetica.html`, revista de enero y prompt de la IA.
