@@ -46,3 +46,4 @@
   - Punto de salida Atlixco 25 Dic: **Av. Circunvalación y 24 Sur, San Manuel** (11:00 a.m. – 11:00 p.m.).
   - Unidad: **Camioneta van para 15 pasajeros** (`img/camioneta_van_15pax.jpg`, foto retocada sin rótulos ajenos).
   - Alcance: `$400 MXN` cubre **únicamente el transporte redondo**; el recorrido iluminado por Atlixco es **público gratuito**.
+- **Ajuste tarifa Atlixco 25 Dic (19 Dic 09:21):** Por solicitud de Hermana Alma en WhatsApp, actualizado de `$400` a **`$450 MXN`** solo transporte redondo en todo el ecosistema (`index.html`, guía dedicada, `destinos_data.js`, `build_master_catalog.py`, revista PDF, `llms.txt`, `ALMA_SALES_BRAIN.md`, Worker `worker_alma_ai.js`).

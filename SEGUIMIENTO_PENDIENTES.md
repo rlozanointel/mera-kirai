@@ -243,3 +243,4 @@ Recordatorios integrados en el panel de control (`#view-gestor`) y programados p
   - Punto de abordaje Atlixco 25 Dic: **Av. Circunvalación y 24 Sur, Jardines de San Manuel**.
   - Unidad: **Camioneta Van para 15 pasajeros** (`img/camioneta_van_15pax.jpg` retocada sin rótulos ni placas de terceros).
   - Alcance `$400 MXN`: **solo transporte redondo**, hacia invernadero y **recorrido iluminado público gratuito**.
+- **Ajuste tarifa Atlixco 25 Dic (19 Dic 09:21):** Actualizado a **`$450 MXN`** solo transporte redondo en portada, Hero, slider, modal, guía, catálogo JS, revista PDF, `llms.txt`, `ALMA_SALES_BRAIN.md` y Worker `alma-ai-assistant`.
