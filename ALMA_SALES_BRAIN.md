@@ -42,3 +42,7 @@
 ## Actualización Salida Prioritaria & Reels (18 Dic 2026)
 - **Prioridad #1 de Diciembre (Viajes):** **Atlixco Villa Iluminada + Visita a Invernadero** — **25 de Diciembre de 2026**, **$400 MXN** viaje redondo por persona saliendo de San Manuel (`11:00 a.m.` salida — `11:00 p.m.` regreso). Cupo limitado; aparta por WhatsApp (`222 801 6244`) o Pre-venta `$200 MXN`. *(Chignahuapan y Acapulco pasan a salidas secundarias de temporada).*
 - **Videos Promocionales Estética (Diciembre al 31 Dic 2026):** Integrados en `estetica.html` en formato vertical `9:16` optimizado (`promo_dic_balayage_2000.mp4` 4.7 MB + `promo_dic_facial_650.mp4` 5.3 MB).
+- **Confirmación de Hermana Alma (18 Dic 2026 21:41):**
+  - Punto de salida Atlixco 25 Dic: **Av. Circunvalación y 24 Sur, San Manuel** (11:00 a.m. – 11:00 p.m.).
+  - Unidad: **Camioneta van para 15 pasajeros** (`img/camioneta_van_15pax.jpg`, foto retocada sin rótulos ajenos).
+  - Alcance: `$400 MXN` cubre **únicamente el transporte redondo**; el recorrido iluminado por Atlixco es **público gratuito**.

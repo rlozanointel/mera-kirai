@@ -298,27 +298,27 @@ const DESTINOS_DB = [
         precio: 400,
         precio_texto: "$400 MXN Viaje Redondo",
         anticipo_apartado: "$200 MXN",
-        tipo_transporte: "Transporte Ejecutivo Redondo (Cupo Limitado)",
+        tipo_transporte: "Camioneta Van 15 Pasajeros (Solo Transporte Redondo)",
         duracion: "Día Completo Navideño (11:00 AM a 11:00 PM)",
         distancia: "35 km desde Puebla",
         tiempo_traslado: "45 min directo",
-        badge: "🎄 Salida 25 Dic • Cupo Limitado",
+        badge: "🎄 Salida 25 Dic • Van 15 Pasajeros",
         imagen: "img/atlixco_villa_iluminada.jpg",
-        descripcion: "Viaje de un día desde Jardines de San Manuel, Puebla hacia Atlixco el 25 de diciembre. Visita a un invernadero de nochebuenas y plantas ornamentales seguida del recorrido por el centro iluminado de Villa Iluminada para disfrutar el ambiente navideño y tomar fotos increíbles. Salida 11:00 a.m. y regreso 11:00 p.m. ¡Cupo limitado!",
+        descripcion: "Viaje de un día (solo transporte redondo) saliendo el 25 de diciembre a las 11:00 a.m. desde Av. Circunvalación y 24 Sur, Jardines de San Manuel, Puebla en camioneta van para 15 pasajeros hacia Atlixco. Visita a un invernadero y recorrido iluminado público gratuito en el centro navideño, regresando a las 11:00 p.m. ¡Cupo limitado a 15 lugares!",
         coordenadas: { lat: 18.9088, lng: -98.4321 },
         itinerario: [
-            { hora: "11:00 AM", actividad: "Cita y salida puntual desde Calle Río Nexapa #6101, Jardines de San Manuel, Puebla." },
-            { hora: "12:00 PM - 15:00 PM", actividad: "Visita a invernadero tradicional en Atlixco (nochebuenas y plantas ornamentales) + tiempo libre para comida en el Pueblo Mágico." },
-            { hora: "17:30 PM - 21:30 PM", actividad: "Encendido y recorrido completo por el Centro Histórico y calles de Villa Iluminada entre luces navideñas y spots fotográficos." },
-            { hora: "22:15 PM", actividad: "Abordaje en unidad para retorno seguro a Puebla." },
-            { hora: "23:00 PM (11:00 PM)", actividad: "Llegada de regreso a Jardines de San Manuel, Puebla." }
+            { hora: "11:00 AM", actividad: "Cita y abordaje puntual en Av. Circunvalación y 24 Sur, Jardines de San Manuel, Puebla (Van 15 pasajeros)." },
+            { hora: "12:00 PM - 15:00 PM", actividad: "Visita a invernadero tradicional en Atlixco + tiempo libre para comida en el Pueblo Mágico." },
+            { hora: "17:30 PM - 21:30 PM", actividad: "Recorrido por el circuito iluminado público gratuito del Centro Histórico de Villa Iluminada entre luces navideñas y spots fotográficos." },
+            { hora: "22:15 PM", actividad: "Abordaje en la camioneta van para retorno seguro a Puebla." },
+            { hora: "23:00 PM (11:00 PM)", actividad: "Llegada de regreso a Av. Circunvalación y 24 Sur, Jardines de San Manuel, Puebla." }
         ],
         incluye: [
-            "Transporte redondo ejecutivo Puebla ⇄ Atlixco",
-            "Visita programada a invernadero y traslado al circuito Villa Iluminada",
+            "Únicamente transporte redondo Puebla ⇄ Atlixco en camioneta van para 15 pasajeros",
+            "Traslado a zona de invernadero y centro de Villa Iluminada (recorrido público gratuito)",
             "Seguro de viajero a bordo, peajes y conductor profesional"
         ],
-        no_incluye: ["Alimentos, bebidas, compras en invernadero o acceso a pabellones de pago opcionales"]
+        no_incluye: ["Entradas a atracciones privadas de pago, alimentos, bebidas ni compras en invernadero"]
     },
     {
         id: "zacatlan-chignahuapan",

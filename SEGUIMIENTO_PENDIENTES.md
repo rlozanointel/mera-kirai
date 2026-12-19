@@ -239,3 +239,7 @@ Recordatorios integrados en el panel de control (`#view-gestor`) y programados p
   1. Confirmar si acepta mantener promo Facial `$650` en video pese al typo `"hidrtatación"` incrustado en el clip original.
   2. Confirmar si `$400 MXN` en Atlixco es solo transporte redondo + traslado al invernadero (sin entradas de paga adicionales) y tarifa niños/menores.
   3. Confirmar si se requiere anticipo/apartado `$200 MXN` o pago completo al apartar por WhatsApp y si continúa habilitado el bono cruzado del `10%` de Estética para Atlixco.
+- **Confirmaciones recibidas de Alma (18 Dic 21:41):**
+  - Punto de abordaje Atlixco 25 Dic: **Av. Circunvalación y 24 Sur, Jardines de San Manuel**.
+  - Unidad: **Camioneta Van para 15 pasajeros** (`img/camioneta_van_15pax.jpg` retocada sin rótulos ni placas de terceros).
+  - Alcance `$400 MXN`: **solo transporte redondo**, hacia invernadero y **recorrido iluminado público gratuito**.
