@@ -289,6 +289,38 @@ const DESTINOS_DB = [
         no_incluye: ["Alimentos y tirolesa"]
     },
     {
+        id: "atlixco-villa-iluminada",
+        nombre: "Atlixco Mágico: Villa Iluminada & Visita a Invernadero (25 Dic)",
+        categoria: "pueblo_magico",
+        subcategoria: "escapada_express",
+        estado: "Puebla",
+        fecha_iso: "2026-12-25",
+        precio: 400,
+        precio_texto: "$400 MXN Viaje Redondo",
+        anticipo_apartado: "$200 MXN",
+        tipo_transporte: "Transporte Ejecutivo Redondo (Cupo Limitado)",
+        duracion: "Día Completo Navideño (11:00 AM a 11:00 PM)",
+        distancia: "35 km desde Puebla",
+        tiempo_traslado: "45 min directo",
+        badge: "🎄 Salida 25 Dic • Cupo Limitado",
+        imagen: "img/atlixco_villa_iluminada.jpg",
+        descripcion: "Viaje de un día desde Jardines de San Manuel, Puebla hacia Atlixco el 25 de diciembre. Visita a un invernadero de nochebuenas y plantas ornamentales seguida del recorrido por el centro iluminado de Villa Iluminada para disfrutar el ambiente navideño y tomar fotos increíbles. Salida 11:00 a.m. y regreso 11:00 p.m. ¡Cupo limitado!",
+        coordenadas: { lat: 18.9088, lng: -98.4321 },
+        itinerario: [
+            { hora: "11:00 AM", actividad: "Cita y salida puntual desde Calle Río Nexapa #6101, Jardines de San Manuel, Puebla." },
+            { hora: "12:00 PM - 15:00 PM", actividad: "Visita a invernadero tradicional en Atlixco (nochebuenas y plantas ornamentales) + tiempo libre para comida en el Pueblo Mágico." },
+            { hora: "17:30 PM - 21:30 PM", actividad: "Encendido y recorrido completo por el Centro Histórico y calles de Villa Iluminada entre luces navideñas y spots fotográficos." },
+            { hora: "22:15 PM", actividad: "Abordaje en unidad para retorno seguro a Puebla." },
+            { hora: "23:00 PM (11:00 PM)", actividad: "Llegada de regreso a Jardines de San Manuel, Puebla." }
+        ],
+        incluye: [
+            "Transporte redondo ejecutivo Puebla ⇄ Atlixco",
+            "Visita programada a invernadero y traslado al circuito Villa Iluminada",
+            "Seguro de viajero a bordo, peajes y conductor profesional"
+        ],
+        no_incluye: ["Alimentos, bebidas, compras en invernadero o acceso a pabellones de pago opcionales"]
+    },
+    {
         id: "zacatlan-chignahuapan",
         nombre: "Chignahuapan & Zacatlán Mágico: Esferas, Aguas Termales y Sidras",
         categoria: "pueblo_magico",

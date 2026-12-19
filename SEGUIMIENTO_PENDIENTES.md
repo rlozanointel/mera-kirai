@@ -225,3 +225,17 @@ Recordatorios integrados en el panel de control (`#view-gestor`) y programados p
 - **4 Hojas Manuscritas Verificadas al 100%:** `IMG-20261024-WA0000.jpg` y `IMG-20261024-WA0001.jpg` (menú completo de 19 servicios), `IMG-20261125-WA0005.jpg` (XV Años `$4,000 / $3,000` + domicilio extra) y `IMG-20261125-WA0008.jpg` (Novia `$5,200` + domicilio extra). Todo cuadrado contra `estetica.html`, JSON-LD y `worker_alma_ai.js`.
 - **✅ Worker `alma-ai-assistant` Desplegado y Verificado en Vivo (`04/Dic/2026 20:46 CST`):** Subido `scripts/worker_alma_ai.js` vía `firefox-session-bridge` preservando bindings (`AI`, `KV_DATA`, `SEND_EMAIL`), purgada la caché de `mera-kirai.com` (`HTTP 200`) y probados ambos modos (`estetica` y `viajes`) en `https://mera-kirai.com/api/chat`.
 - **Pendiente:** promos de enero de Alma (finales de dic / inicios de ene) → actualizar `estetica.html`, revista de enero y prompt de la IA.
+
+
+### §33. Actualización 18 Dic 2026 — Videos Diciembre Estética + Prioridad Atlixco Villa Iluminada (25 Dic)
+- **Estética (`estetica.html`):** Integrados los 2 reels verticales (`9:16`) de promociones diciembre 2026 en `#paquetes-promocionales` mediante reproductor con selector de pestañas (`#promo-video-showcase`) + botones `"Ver Video Promo"` dentro de las tarjetas Promoción 3 y Promoción 4, respetando relación `9:16` (`object-fit: contain`) para no recortar textos en móvil ni escritorio:
+  - `video/salon/promo_dic_balayage_2000.mp4` (`4.7 MB`, `720x1280`, `-movflags +faststart`)
+  - `video/salon/promo_dic_facial_650.mp4` (`5.3 MB`, recomprimido con `ffmpeg` CRF 24 `720x1280` desde `38.6 MB`)
+- **Viaje Prioritario #1 (`index.html`, `viajes/atlixco-villa-iluminada.html`, `destinos_data.js`, `build_master_catalog.py`, `sectur_737_catalog.js`, `Catalogo_Editorial_La_Ruta_Del_Aguila_2026.pdf`, `llms.txt`, `sitemap.xml`, `ALMA_SALES_BRAIN.md`, `scripts/worker_alma_ai.js`):**
+  - Nueva salida estelar en primer plano: **Atlixco Villa Iluminada + Visita a Invernadero** (**25 Dic 2026**, **$400 MXN viaje redondo**, salida **11:00 a.m.** / regreso **11:00 p.m.**, cupo limitado, aparta por WhatsApp / Pre-venta $200). Imagen editorial generada en `img/atlixco_villa_iluminada.jpg`.
+  - Chignahuapan & Zacatlán y Acapulco Fin de Año permanecen activos como salidas secundarias debajo de Atlixco.
+  - Corregido en `llms.txt`: Paquete Novia `$5,000` -> `$5,200 MXN`.
+- **Pendiente respuesta de Alma (puntos enviados por Roger):**
+  1. Confirmar si acepta mantener promo Facial `$650` en video pese al typo `"hidrtatación"` incrustado en el clip original.
+  2. Confirmar si `$400 MXN` en Atlixco es solo transporte redondo + traslado al invernadero (sin entradas de paga adicionales) y tarifa niños/menores.
+  3. Confirmar si se requiere anticipo/apartado `$200 MXN` o pago completo al apartar por WhatsApp y si continúa habilitado el bono cruzado del `10%` de Estética para Atlixco.
