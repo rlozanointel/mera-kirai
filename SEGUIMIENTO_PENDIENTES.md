@@ -244,3 +244,14 @@ Recordatorios integrados en el panel de control (`#view-gestor`) y programados p
   - Unidad: **Camioneta Van para 15 pasajeros** (`img/camioneta_van_15pax.jpg` retocada sin rótulos ni placas de terceros).
   - Alcance `$400 MXN`: **solo transporte redondo**, hacia invernadero y **recorrido iluminado público gratuito**.
 - **Ajuste tarifa Atlixco 25 Dic (19 Dic 09:21):** Actualizado a **`$450 MXN`** solo transporte redondo en portada, Hero, slider, modal, guía, catálogo JS, revista PDF, `llms.txt`, `ALMA_SALES_BRAIN.md` y Worker `alma-ai-assistant`.
+
+---
+
+### §34. Actualización 25 Dic 2026 — Nuevos QRs de Salón (`QR_05` SPEI/CLABE y `QR_06` Reseñas Google Maps) + Modal 1-Clic en `estetica.html`
+- **Modal Transferencia SPEI (`estetica.html#pago-spei`):** Añadido modal `#speiModal` activable al instante desde `https://estetica.mera-kirai.com/#pago-spei` (o botón **Transferencia SPEI / Copiar CLABE** en Ubicación y menú móvil) con datos oficiales (**Banco Azteca**, Beneficiario **Alma Luis**, CLABE **`127180012120460272`**), botón de copiado en 1 clic (`copySalonClabe`) y envío directo de comprobante por WhatsApp (`222 801 6244`). Preserva `#hash`/`?query` en `history.replaceState` para el subdominio `estetica.mera-kirai.com`.
+- **Enlace Permanente de Reseñas en Google Maps (`Estudio de Belleza Imagen y Estilo`):** Resuelto el enlace `https://maps.app.goo.gl/kkgLpFe2aLPMexuu9` (`0x85cfbf71a2bc9153:0x95ed36324976cbaf`, KG `/g/11lmcv1694`) hasta su `Place ID` oficial **`ChIJU5G8onG_z4URr8t2STI27ZU`**, generando la ruta directa de calificación **`https://search.google.com/local/writereview?placeid=ChIJU5G8onG_z4URr8t2STI27ZU`** (permanece válida aunque actualicen el nombre comercial para incluir `"Alma"`).
+- **Script Reproducible (`scripts/generate_salon_qrs.py`) y Entregables en `qrs_salon/` (A5 + PNG `1680×2382` + Planilla Carta 2×2):**
+  - `QR_05_Pago_SPEI_CLABE.pdf` / `.png`
+  - `QR_06_Resenas_Google_Maps.pdf` / `.png`
+  - `01_Planilla_Impresion_CLABE_y_Maps.pdf` / `_preview.png` (2 copias de cada uno listas para imprimir y recortar).
+- **Nota sobre `.gitignore`:** Se mantiene `qrs_salon/` ignorado en `.gitignore` para no subir PDFs/PNGs pesados al hosting estático de GitHub Pages, dejando versionado el script generador en `scripts/generate_salon_qrs.py`.

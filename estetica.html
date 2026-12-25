@@ -1632,6 +1632,7 @@
             <li><a href="tienda.html"><i class="fas fa-shopping-bag"></i> Distribuidora Lendan Oficial</a></li>
             <li><a href="https://mera-kirai.com"><i class="fas fa-plane"></i> Ruta del Águila (Viajes CDMX y Playas)</a></li>
             <li><a href="javascript:void(0)" onclick="toggleSalonMobileNav(); toggleSalonAiChat();" style="color:var(--brand-rose-light); font-weight:700;"><i class="fas fa-sparkles"></i> Consultar Asistente Alma IA</a></li>
+            <li><a href="javascript:void(0)" onclick="toggleSalonMobileNav(); openSpeiModal();" style="color:#fde047; font-weight:700;"><i class="fas fa-university"></i> Transferencia SPEI (Copiar CLABE)</a></li>
             <li><a href="#ubicacion-citas" onclick="toggleSalonMobileNav()"><i class="fas fa-map-marker-alt"></i> Ubicación y Horarios</a></li>
         </ul>
         <div style="padding:1.2rem; border-top:1px solid rgba(255,255,255,0.08); display:flex; flex-direction:column; gap:10px;">
@@ -2456,6 +2457,47 @@
         </div>
     </div>
 
+    <!-- Modal Transferencia Directa SPEI / CLABE (1 Clic) -->
+    <div class="lightbox-modal" id="speiModal" onclick="if(event.target===this) closeSpeiModal()" role="dialog" aria-modal="true" aria-labelledby="speiModalTitle">
+        <div style="position:relative; width:100%; max-width:460px; background:linear-gradient(155deg, #2b0947 0%, #170629 100%); border:1.5px solid rgba(253,224,71,0.55); border-radius:24px; padding:1.75rem 1.5rem 1.5rem; box-shadow:0 24px 60px rgba(0,0,0,0.75); color:#fff;">
+            <button type="button" onclick="closeSpeiModal()" aria-label="Cerrar ventana de pago" style="position:absolute; top:14px; right:14px; width:40px; height:40px; border-radius:50%; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); color:#fff; font-size:1.1rem; cursor:pointer; display:flex; align-items:center; justify-content:center;">✕</button>
+
+            <div style="font-size:0.74rem; letter-spacing:1.8px; text-transform:uppercase; color:#fde047; font-weight:800; margin-bottom:4px;">🏦 Transferencia Interbancaria SPEI</div>
+            <h3 id="speiModalTitle" style="font-family:var(--font-serif); font-size:1.6rem; color:#fff; line-height:1.2; margin-bottom:4px;">Pago Directo a Estudio "Alma"</h3>
+            <p style="font-size:0.86rem; color:#e9d5ff; margin-bottom:1.15rem; line-height:1.5;">Sin comisiones y directo a la cuenta oficial para servicios del salón, productos o apartados de viaje.</p>
+
+            <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(253,224,71,0.3); border-radius:16px; padding:1rem 1.1rem; margin-bottom:1rem;">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:0.9rem; margin-bottom:6px;">
+                    <span style="color:#d8b4fe;">Banco</span>
+                    <strong style="color:#fff;">Banco Azteca</strong>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:0.9rem; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.1); margin-bottom:10px;">
+                    <span style="color:#d8b4fe;">Beneficiario</span>
+                    <strong style="color:#fff;">Alma Luis</strong>
+                </div>
+                <div style="font-size:0.76rem; text-transform:uppercase; letter-spacing:1px; color:#e9d5ff; margin-bottom:4px;">CLABE Interbancaria (18 dígitos)</div>
+                <div id="speiClabeCode" style="font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size:1.28rem; font-weight:800; color:#fde047; letter-spacing:1.2px; word-break:break-all; user-select:all;">127180012120460272</div>
+            </div>
+
+            <button type="button" id="speiCopyBtn" onclick="copySalonClabe(this)" style="width:100%; min-height:48px; padding:12px 16px; border-radius:14px; border:none; background:linear-gradient(135deg, #fde047, #d4af37); color:#1a062d; font-weight:900; font-size:0.98rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:10px; box-shadow:0 8px 20px rgba(212,175,55,0.3);">
+                <i class="fas fa-copy"></i> Copiar CLABE en 1 Clic
+            </button>
+            <div id="speiCopyToast" style="display:none; text-align:center; font-size:0.84rem; font-weight:700; color:#86efac; margin-bottom:10px;">✅ ¡CLABE copiada! Ya puedes pegarla en tu app bancaria.</div>
+
+            <a href="https://wa.me/522228016244?text=Hola%20Alma%2C%20te%20comparto%20mi%20comprobante%20de%20transferencia%20SPEI" target="_blank" rel="noopener noreferrer" style="width:100%; min-height:46px; padding:11px 16px; border-radius:14px; background:#25d366; color:#052e16; font-weight:800; font-size:0.92rem; text-decoration:none; display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:10px;">
+                <i class="fab fa-whatsapp" style="font-size:1.1rem;"></i> Enviar Comprobante por WhatsApp
+            </a>
+
+            <div style="font-size:0.78rem; color:#d8b4fe; line-height:1.45; text-align:center; margin-bottom:12px;">
+                También puedes depositar en efectivo en ventanilla <strong>Banco Azteca / Elektra</strong> o en <strong>OXXO</strong> indicando depósito a cuenta Banco Azteca.
+            </div>
+
+            <button type="button" onclick="closeSpeiModal()" style="width:100%; padding:10px 14px; border-radius:12px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.16); color:#f3e8ff; font-weight:700; font-size:0.86rem; cursor:pointer;">
+                ✨ Ver Servicios y Promos del Salón
+            </button>
+        </div>
+    </div>
+
     <!-- Preguntas Frecuentes del Salón (Paridad 1:1 con FAQPage JSON-LD) -->
     <section class="section-wrap" id="preguntas-frecuentes-estetica">
         <div class="section-header">
@@ -2493,11 +2535,18 @@
                     🕒 <strong>Cortes Sin Costo (Alumna Supervisada):</strong> Lun, Mié y Vie de 4:00 PM a 5:00 PM (Previa cita • Corte únicamente)<br>
                     🕒 <strong>Horario General del Estudio:</strong> Lunes a Sábado de 10:00 AM a 7:30 PM (Con previa cita)<br>
                     🏦 <strong>Anticipos / Transferencia SPEI:</strong> Banco Azteca • CLABE <code style="color:#fde047;">127180012120460272</code> (Beneficiario: Alma Luis)
+                    <button type="button" onclick="openSpeiModal()" style="margin-left:6px; background:rgba(253,224,71,0.16); color:#fde047; border:1px solid rgba(253,224,71,0.45); border-radius:8px; padding:3px 10px; font-size:0.8rem; font-weight:700; cursor:pointer;">📋 Copiar CLABE</button>
                 </p>
                 <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:1.5rem;">
                     <button type="button" onclick="openSalonWaModal('Hola Alma, me gustaría agendar una cita para esta semana')" class="btn-book-service" style="padding:12px 22px; font-size:0.95rem; border-radius:12px;">
                         <i class="fab fa-whatsapp"></i> Agendar Mi Cita Directa
                     </button>
+                    <button type="button" onclick="openSpeiModal()" class="btn-book-service" style="background:rgba(253,224,71,0.16); color:#fde047; border:1px solid rgba(253,224,71,0.5); padding:12px 20px; font-size:0.95rem; border-radius:12px;">
+                        <i class="fas fa-university"></i> Transferencia SPEI
+                    </button>
+                    <a href="https://search.google.com/local/writereview?placeid=ChIJU5G8onG_z4URr8t2STI27ZU" target="_blank" rel="noopener noreferrer" class="btn-book-service" style="background:rgba(56,189,248,0.16); color:#7dd3fc; border:1px solid rgba(56,189,248,0.45); padding:12px 20px; font-size:0.95rem; border-radius:12px;">
+                        <i class="fas fa-star"></i> Calificar en Google Maps
+                    </a>
                     <a href="tienda.html" class="btn-book-service" style="background:rgba(212,175,55,0.2); color:#fde047; border:1px solid rgba(212,175,55,0.5); padding:12px 20px; font-size:0.95rem; border-radius:12px;">
                         <i class="fas fa-shopping-bag"></i> Tienda Lendan
                     </a>
@@ -2702,12 +2751,71 @@
         }
 
         document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'Escape') {
+                closeLightbox();
+                closeSpeiModal();
+            }
         });
+
+        function openSpeiModal() {
+            const modal = document.getElementById('speiModal');
+            if (modal) modal.classList.add('active');
+        }
+
+        function closeSpeiModal() {
+            const modal = document.getElementById('speiModal');
+            if (modal) modal.classList.remove('active');
+        }
+
+        function copySalonClabe(btn) {
+            const clabe = '127180012120460272';
+            const showOk = () => {
+                const toast = document.getElementById('speiCopyToast');
+                if (toast) toast.style.display = 'block';
+                if (btn) {
+                    const orig = btn.innerHTML;
+                    btn.innerHTML = '<i class="fas fa-check"></i> ¡CLABE Copiada!';
+                    setTimeout(() => { btn.innerHTML = orig; }, 2200);
+                }
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(clabe).then(showOk).catch(() => fallbackCopyClabe(clabe, showOk));
+            } else {
+                fallbackCopyClabe(clabe, showOk);
+            }
+        }
+
+        function fallbackCopyClabe(text, cb) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+                document.execCommand('copy');
+                if (cb) cb();
+            } catch (e) {
+                window.prompt('Copia la CLABE Banco Azteca:', text);
+            }
+            document.body.removeChild(ta);
+        }
+
+        function checkSpeiDeepLink() {
+            const h = (window.location.hash || '').toLowerCase();
+            const q = new URLSearchParams(window.location.search).get('pago');
+            if (h === '#pago-spei' || h === '#transferencia' || h === '#clabe' || q === 'spei') {
+                openSpeiModal();
+            }
+        }
+
+        checkSpeiDeepLink();
+        window.addEventListener('hashchange', checkSpeiDeepLink);
 
         if (window.history && window.history.replaceState && window.location.pathname.indexOf('estetica.html') !== -1) {
             if (window.location.hostname.startsWith('estetica.')) {
-                window.history.replaceState(null, '', '/');
+                window.history.replaceState(null, '', '/' + (window.location.search || '') + (window.location.hash || ''));
             }
         }
     </script>
